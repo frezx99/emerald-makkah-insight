@@ -1,29 +1,14 @@
 import { createFileRoute } from "@tanstack/react-router";
+import MakkahTwinDashboard from "@/components/MakkahTwinDashboard";
 
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Your App" },
-      { name: "description", content: "Replace this with a one-sentence description of your app." },
-      { property: "og:title", content: "Your App" },
-      { property: "og:description", content: "Replace this with a one-sentence description of your app." },
+      { title: "Makkah Twin — Digital Twin Command Center" },
+      { name: "description", content: "AI-powered Digital Twin platform for crowd management and proactive intelligence across Makkah." },
+      { property: "og:title", content: "Makkah Twin — العقل الرقمي لمكة" },
+      { property: "og:description", content: "Real-time crowd intelligence, predictive bottleneck detection, and dispatch coordination for the holy city." },
     ],
   }),
-  component: Index,
+  component: () => <MakkahTwinDashboard />,
 });
-
-// IMPORTANT: Replace this placeholder. See ./README.md for routing conventions.
-function Index() {
-  return (
-    <div
-      className="flex min-h-screen items-center justify-center"
-      style={{ backgroundColor: "#fcfbf8" }}
-    >
-      <img
-        data-lovable-blank-page-placeholder="REMOVE_THIS"
-        src="https://cdn.gpteng.co/blank-app-v1.svg"
-        alt="Your app will live here!"
-      />
-    </div>
-  );
-}
